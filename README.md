@@ -1,6 +1,16 @@
 # Crypto exchange CLI examples
 
-Each package contains a standalone TypeScript CLI for market data, funding, limit orders and grids. Use Node.js 22.13 or newer to run all six. From a checkout, run `npm ci`, then `npm run build`. Run `node packages/htx/dist/cli.js --help` to see the HTX commands.
+Each package contains a standalone TypeScript CLI for market data, funding, limit orders and grids. Use Node.js 22.13 or newer to run all six. The packages are not on npm yet. Install from GitHub:
+
+```sh
+git clone https://github.com/LostInSpacexoxo/crypto-examples.git
+cd crypto-examples
+npm ci --ignore-scripts --no-audit --no-fund
+npm run build
+node packages/gate/dist/cli.js orderbook --once
+```
+
+Swap `gate` for `kucoin`, `coinbase`, `hyperliquid`, `kraken` or `htx`.
 
 | Exchange | Package and guide | SDK | Status |
 | --- | --- | --- | --- |

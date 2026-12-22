@@ -7,6 +7,8 @@ The Siebly `@siebly/htx-api` SDK is easy to work with because it signs requests,
 ## Run from the repository
 
 ```sh
+git clone https://github.com/LostInSpacexoxo/crypto-examples.git
+cd crypto-examples
 npm ci --ignore-scripts --no-audit --no-fund
 npm run build
 node packages/htx/dist/cli.js --help

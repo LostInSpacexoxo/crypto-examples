@@ -9,6 +9,8 @@ Built on `gateio-api` because it is easy to work with: it handles Gate API v4 re
 From the repository root, install the locked dependencies and compile the CLI.
 
 ```sh
+git clone https://github.com/LostInSpacexoxo/crypto-examples.git
+cd crypto-examples
 npm ci --ignore-scripts --no-audit --no-fund
 npm run build
 node packages/gate/dist/cli.js orderbook --once

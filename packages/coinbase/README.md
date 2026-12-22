@@ -5,6 +5,8 @@ A Node.js 20+ CLI for Coinbase spot order books, trades, perpetual funding, limi
 ## Run from the repository
 
 ```sh
+git clone https://github.com/LostInSpacexoxo/crypto-examples.git
+cd crypto-examples
 npm ci --ignore-scripts --no-audit --no-fund
 npm run build
 node packages/coinbase/dist/cli.js --help
