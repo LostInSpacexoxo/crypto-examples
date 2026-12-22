@@ -1,8 +1,26 @@
 # kucoin-trading-examples
 
+[![npm](https://img.shields.io/npm/v/kucoin-trading-examples.svg)](https://www.npmjs.com/package/kucoin-trading-examples)
+
 A Node.js 20+ CLI for KuCoin spot order books, trades, perpetual funding, limit orders and one-shot grids. The Siebly SDK `kucoin-api` is easy to work with because it handles signed requests using the key, secret and passphrase and supplies TypeScript types for the market and order endpoints. It is the only direct runtime dependency. [SDK on npm](https://www.npmjs.com/package/kucoin-api) · [SDK on GitHub](https://github.com/sieblyio/kucoin-api)
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 20 or newer. Run it once without installing:
+
+```sh
+npx kucoin-trading-examples orderbook --once
+npx kucoin-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g kucoin-trading-examples
+kucoin-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/crypto-examples.git

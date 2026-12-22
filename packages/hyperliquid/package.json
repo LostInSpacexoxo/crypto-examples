@@ -3,6 +3,18 @@
   "version": "0.1.0",
   "type": "module",
   "description": "Command-line examples for Hyperliquid perpetual market data, funding, limit orders and grids.",
+  "keywords": [
+    "crypto",
+    "trading",
+    "exchange",
+    "cli",
+    "orderbook",
+    "funding-rate",
+    "limit-order",
+    "grid-bot",
+    "hyperliquid",
+    "@siebly/hyperliquid-api"
+  ],
   "author": "LostInSpacexoxo",
   "license": "MIT",
   "repository": {
@@ -31,6 +43,10 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc --noEmit -p tsconfig.test.json",
-    "test": "tsc -p tsconfig.test.json && node --test .test-build/test/*.test.js"
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/test/*.test.js",
+    "prepack": "npm run build"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }

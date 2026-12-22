@@ -1,10 +1,28 @@
 # kraken-trading-examples
 
+[![npm](https://img.shields.io/npm/v/kraken-trading-examples.svg)](https://www.npmjs.com/package/kraken-trading-examples)
+
 A Node.js 20+ CLI for Kraken spot market data, limit orders and grids, with perpetual funding from Kraken Futures.
 
 The Siebly SDK `@siebly/kraken-api` is easy to work with because it handles request signing and provides TypeScript types for orders and market data. It also handles WebSocket reconnection and resubscription. This CLI uses REST polling. [SDK on npm](https://www.npmjs.com/package/@siebly/kraken-api) · [SDK on GitHub](https://github.com/sieblyio/kraken-api)
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 20 or newer. Run it once without installing:
+
+```sh
+npx kraken-trading-examples orderbook --once
+npx kraken-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g kraken-trading-examples
+kraken-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/crypto-examples.git

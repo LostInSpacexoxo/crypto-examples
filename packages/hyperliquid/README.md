@@ -1,5 +1,7 @@
 # hyperliquid-trading-examples
 
+[![npm](https://img.shields.io/npm/v/hyperliquid-trading-examples.svg)](https://www.npmjs.com/package/hyperliquid-trading-examples)
+
 A Node.js 20+ CLI for Hyperliquid native perpetuals.
 
 ## Referral and builder fee disclosure
@@ -10,7 +12,23 @@ The SDK README describes a 4% referral fee discount for eligible accounts withou
 
 The Siebly SDK `@siebly/hyperliquid-api` is easy to work with because it handles request signing and provides TypeScript types for orders and market data. It also handles WebSocket reconnection and resubscription. This CLI uses REST polling. [SDK on npm](https://www.npmjs.com/package/@siebly/hyperliquid-api) · [SDK on GitHub](https://github.com/sieblyio/hyperliquid-api)
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 20 or newer. Run it once without installing:
+
+```sh
+npx hyperliquid-trading-examples orderbook --once
+npx hyperliquid-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g hyperliquid-trading-examples
+hyperliquid-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/crypto-examples.git

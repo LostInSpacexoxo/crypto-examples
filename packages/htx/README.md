@@ -1,10 +1,28 @@
 # htx-trading-examples
 
+[![npm](https://img.shields.io/npm/v/htx-trading-examples.svg)](https://www.npmjs.com/package/htx-trading-examples)
+
 A Node.js 22.13+ CLI for HTX spot market data, limit orders and one-shot grids. Funding rates come from HTX USDT-margined linear swaps.
 
 The Siebly `@siebly/htx-api` SDK is easy to work with because it signs requests, handles WebSocket reconnects and provides TypeScript types for orders and market data. This CLI uses REST polling. [SDK on npm](https://www.npmjs.com/package/@siebly/htx-api) · [SDK on GitHub](https://github.com/sieblyio/htx-api)
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 22.13 or newer. Run it once without installing:
+
+```sh
+npx htx-trading-examples orderbook --once
+npx htx-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g htx-trading-examples
+htx-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/crypto-examples.git

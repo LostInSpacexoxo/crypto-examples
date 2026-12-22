@@ -1,10 +1,28 @@
 # gate-trading-examples
 
+[![npm](https://img.shields.io/npm/v/gate-trading-examples.svg)](https://www.npmjs.com/package/gate-trading-examples)
+
 A Node.js 20+ CLI for Gate spot order books, public trades, USDT perpetual funding rates, spot limit orders and one-shot grids. Market data uses REST polling. The only direct runtime dependency is the Siebly Gate SDK. [SDK on npm](https://www.npmjs.com/package/gateio-api) · [SDK on GitHub](https://github.com/sieblyio/gateio-api)
 
 Built on `gateio-api` because it is easy to work with: it handles Gate API v4 request signing, WebSocket reconnects, and TypeScript types for spot and futures endpoints out of the box.
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 20 or newer. Run it once without installing:
+
+```sh
+npx gate-trading-examples orderbook --once
+npx gate-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g gate-trading-examples
+gate-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 From the repository root, install the locked dependencies and compile the CLI.
 

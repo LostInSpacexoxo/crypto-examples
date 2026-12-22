@@ -1,8 +1,26 @@
 # coinbase-trading-examples
 
+[![npm](https://img.shields.io/npm/v/coinbase-trading-examples.svg)](https://www.npmjs.com/package/coinbase-trading-examples)
+
 A Node.js 20+ CLI for Coinbase spot order books, trades, perpetual funding, limit orders and one-shot grids. The Siebly SDK `coinbase-api` is easy to work with because it handles CDP request signing and supplies TypeScript types for the market and order endpoints. It is the only direct runtime dependency. [SDK on npm](https://www.npmjs.com/package/coinbase-api) · [SDK on GitHub](https://github.com/sieblyio/coinbase-api)
 
-## Run from the repository
+## Install from npm
+
+Requires Node.js 20 or newer. Run it once without installing:
+
+```sh
+npx coinbase-trading-examples orderbook --once
+npx coinbase-trading-examples funding --limit 5
+```
+
+Or install it globally:
+
+```sh
+npm install -g coinbase-trading-examples
+coinbase-trading-examples --help
+```
+
+## Run from the repository (from GitHub)
 
 ```sh
 git clone https://github.com/LostInSpacexoxo/crypto-examples.git
