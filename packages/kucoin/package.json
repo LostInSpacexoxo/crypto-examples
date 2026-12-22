@@ -1,0 +1,36 @@
+{
+  "name": "kucoin-trading-examples",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Command-line examples for KuCoin spot market data, perpetual funding, limit orders and grids.",
+  "author": "LostInSpacexoxo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LostInSpacexoxo/crypto-examples.git",
+    "directory": "packages/kucoin"
+  },
+  "homepage": "https://github.com/LostInSpacexoxo/crypto-examples/tree/main/packages/kucoin#readme",
+  "bugs": {
+    "url": "https://github.com/LostInSpacexoxo/crypto-examples/issues"
+  },
+  "bin": {
+    "kucoin-trading-examples": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "kucoin-api": "^2.8.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit -p tsconfig.test.json",
+    "test": "tsc -p tsconfig.test.json && node --test .test-build/test/*.test.js"
+  }
+}

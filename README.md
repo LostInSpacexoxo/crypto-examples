@@ -5,8 +5,8 @@ Each npm workspace contains a standalone TypeScript CLI built on the exchange's 
 | Exchange | Package | Status |
 | --- | --- | --- |
 | Gate | [gate-trading-examples](packages/gate/README.md) | Ready · 0.1.0 |
-| KuCoin | — | Planned |
-| Coinbase | — | Planned |
+| KuCoin | [kucoin-trading-examples](packages/kucoin/README.md) | Ready · 0.1.0 |
+| Coinbase | [coinbase-trading-examples](packages/coinbase/README.md) | Ready · 0.1.0 |
 | Hyperliquid | — | Planned |
 | Kraken | — | Planned |
 | HTX | — | Planned |
